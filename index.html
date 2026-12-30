@@ -373,6 +373,25 @@
     padding: 0;
   }
 
+  .timeline-logo-link,
+  .timeline-logo-link:hover,
+  .timeline-logo-link:focus,
+  .timeline-logo-link:active {
+    display: block;
+    flex-shrink: 0;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+  }
+
+  .timeline-logo-link .timeline-logo {
+    display: block;
+  }
+
+  .timeline-logo-link:hover {
+    opacity: 0.85;
+  }
+
   .timeline-body {
     min-width: 0;
     flex: 1;
@@ -597,7 +616,7 @@
       <ol class="timeline">
         <!-- Add more entries by copying an <li class="timeline-item"> block -->
         <li class="timeline-item">
-          <img class="timeline-logo timeline-logo-full" src="assets/logos/adobe.png" alt="Adobe" width="48" height="48">
+          <a class="timeline-logo-link" href="https://www.adobe.com/" target="_blank" rel="noopener noreferrer" aria-label="Adobe website"><img class="timeline-logo timeline-logo-full" src="assets/logos/adobe.png" alt="Adobe website" width="48" height="48"></a>
           <div class="timeline-body">
             <h3>Data Analyst</h3>
             <div class="timeline-org">
@@ -611,7 +630,7 @@
           </div>
         </li>
         <li class="timeline-item">
-          <img class="timeline-logo timeline-logo-full" src="assets/logos/hult.png?v=20261230" alt="Hult International Business School" width="48" height="48">
+          <a class="timeline-logo-link" href="https://www.hult.edu/" target="_blank" rel="noopener noreferrer" aria-label="Hult International Business School website"><img class="timeline-logo timeline-logo-full" src="assets/logos/hult.png?v=20261230" alt="Hult International Business School website" width="48" height="48"></a>
           <div class="timeline-body">
             <h3>Welcome Team Coordinator</h3>
             <div class="timeline-org">
@@ -625,7 +644,7 @@
           </div>
         </li>
         <li class="timeline-item">
-          <img class="timeline-logo" src="assets/logos/spacequant.png?v=20261230" alt="SpaceQuant" width="48" height="48">
+          <a class="timeline-logo-link" href="https://spacequant.com/" target="_blank" rel="noopener noreferrer" aria-label="SpaceQuant website"><img class="timeline-logo" src="assets/logos/spacequant.png?v=20261230" alt="SpaceQuant website" width="48" height="48"></a>
           <div class="timeline-body">
             <h3>Product Analyst</h3>
             <div class="timeline-org">
@@ -639,7 +658,7 @@
           </div>
         </li>
         <li class="timeline-item">
-          <img class="timeline-logo timeline-logo-full" src="assets/logos/university-of-gothenburg.png" alt="University of Gothenburg" width="48" height="48">
+          <a class="timeline-logo-link" href="https://www.gu.se/en" target="_blank" rel="noopener noreferrer" aria-label="University of Gothenburg website"><img class="timeline-logo timeline-logo-full" src="assets/logos/university-of-gothenburg.png" alt="University of Gothenburg website" width="48" height="48"></a>
           <div class="timeline-body">
             <h3>Summer Intern, Marine Ecophysiology</h3>
             <div class="timeline-org">
