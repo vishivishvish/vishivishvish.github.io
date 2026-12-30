@@ -328,6 +328,112 @@
     opacity: 0.95;
   }
 
+  /* Experience timeline */
+  .timeline {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .timeline-item {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding-bottom: 32px;
+  }
+
+  .timeline-item:not(:last-child)::before {
+    content: '';
+    position: absolute;
+    left: 23.5px;
+    top: 54px;
+    bottom: 6px;
+    width: 1px;
+    background: rgba(255, 243, 176, 0.28);
+  }
+
+  .timeline-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .timeline-logo {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    object-fit: contain;
+    background: #FFFFFF;
+    padding: 4px;
+    box-shadow: 0 0 0 1px rgba(255, 243, 176, 0.15);
+  }
+
+  .timeline-logo-full {
+    background: #000000;
+    padding: 0;
+  }
+
+  .timeline-body {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .timeline-body h3 {
+    margin: 0 0 3px 0;
+    font-size: 17px;
+    line-height: 1.35;
+    font-weight: 700;
+    letter-spacing: -0.2px;
+  }
+
+  .timeline-org {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    flex-wrap: wrap;
+  }
+
+  .timeline-sep {
+    opacity: 0.55;
+  }
+
+  .timeline-type {
+    font-weight: 400;
+    opacity: 0.85;
+  }
+
+  .timeline-dates,
+  .timeline-location {
+    font-size: 13px;
+    line-height: 1.6;
+    opacity: 0.82;
+  }
+
+  .timeline-body p {
+    font-size: 15px;
+    line-height: 1.65;
+    margin: 10px 0 0;
+  }
+
+  @media (max-width: 640px) {
+    .timeline-item {
+      gap: 12px;
+      padding-bottom: 28px;
+    }
+
+    .timeline-body h3 {
+      font-size: 16px;
+    }
+
+    .timeline-body p {
+      font-size: 14px;
+      line-height: 1.65;
+    }
+  }
+
   /* Back to top button */
   .site-footer {
     margin-top: 64px;
@@ -482,6 +588,43 @@
       <p>That is why I am in AI education rather than a lab. Designing how people learn AI forces me to study the learning process itself, and I think <strong>the mechanics of biological learning</strong>, once we understand them better, hold clues that are missing from how we train AI models. Great Learning gives me a research seat with <strong>real learners on one side and the frontier of the field on the other</strong>.</p>
       <p>Beyond my day-to-day work, I am building toward a long-term <strong>Polymath Dream</strong>. It runs on two parallel tracks that share a single curriculum. On one track, I am working to become an <strong>intermediate-level polymath</strong> across a deliberately sequenced range of scientific and engineering disciplines, from mathematics, computing, and machine learning to neuroscience, biology, robotics, and physics. On the other, a <strong>continual-learning agent</strong> learns from that same curriculum and is measured on whether it keeps improving over time.</p>
       <p>What makes this exciting to me is that the two tracks feed each other. As I learn, I look for the ideas and connections between fields that might change <strong>not just what the agent knows, but how it learns</strong>, and I test those ideas against concrete measures of progress. It is a <strong>decade-long pursuit</strong>, part personal education and part research into learning itself, and it grows directly out of my conviction that human learning and machine learning have much to teach each other.</p>
+    </details>
+  </div>
+
+  <div class="section experience" id="experience">
+    <details open>
+      <summary><h2>Experience</h2></summary>
+      <ol class="timeline">
+        <!-- Add more entries by copying an <li class="timeline-item"> block -->
+        <li class="timeline-item">
+          <img class="timeline-logo" src="assets/logos/spacequant.png" alt="SpaceQuant" width="48" height="48">
+          <div class="timeline-body">
+            <h3>Product Analyst</h3>
+            <div class="timeline-org">
+              <a href="https://spacequant.com/" target="_blank" rel="noopener noreferrer" class="designation-link">SpaceQuant</a>
+              <span class="timeline-sep"> · </span>
+              <span class="timeline-type">Internship</span>
+            </div>
+            <div class="timeline-dates">May 2017 – Jul 2017 · 3 mos</div>
+            <div class="timeline-location">San Francisco, California, United States</div>
+            <p>3-month Internship at SpaceQuant working under <a href="https://www.linkedin.com/in/klaura" target="_blank" rel="noopener noreferrer" class="designation-link">Laura Krashakova</a>, in setting up and testing the automated underwriting and performance analysis business for commercial real estate lenders and investors.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <img class="timeline-logo timeline-logo-full" src="assets/logos/university-of-gothenburg.png" alt="University of Gothenburg" width="48" height="48">
+          <div class="timeline-body">
+            <h3>Summer Intern, Marine Ecophysiology</h3>
+            <div class="timeline-org">
+              <a href="https://www.gu.se/en" target="_blank" rel="noopener noreferrer" class="designation-link">University of Gothenburg</a>
+              <span class="timeline-sep"> · </span>
+              <span class="timeline-type">Internship</span>
+            </div>
+            <div class="timeline-dates">May 2014 – Jul 2014 · 3 mos</div>
+            <div class="timeline-location">Gothenburg, Sweden</div>
+            <p>3-month Marine Ecophysiology summer internship under <a href="https://scholar.google.com/citations?user=ukWND94AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="designation-link">Prof. Hannah Wood</a> in Gothenburg, Sweden, investigating the physiological plasticity and adaptation abilities of marine isopods (<em>Idotea balthica</em>) in the Baltic Sea.</p>
+          </div>
+        </li>
+      </ol>
     </details>
   </div>
 
