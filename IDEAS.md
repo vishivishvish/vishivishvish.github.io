@@ -4,9 +4,9 @@ A running list of what's planned or dreamed up for [vishivishvish.github.io](htt
 
 ## Live
 
-- [x] About
-- [x] Experience
-- [x] Education
+- [x] ~~About~~
+- [x] ~~Experience~~
+- [x] ~~Education~~
 
 ## Planned sections
 
