@@ -39,3 +39,4 @@ In the order they'll appear on the page:
 - [Divya Nori](https://divnori.github.io/), for the sticky navigation, collapsible sections, and publication cards
 - [Andrej Karpathy](https://karpathy.ai/), for the career timeline with logos
 - [Jeff Dean](https://jeffdean.info/), for dense, dated lists of talks, honors, and projects
+- [Vincent Koc](https://vincent.build/) ([GitHub](https://github.com/vincentkoc)), for a minimal, writing-first site with dated posts, GitHub, X and RSS links, and a dense GitHub profile with hundreds of public repos
