@@ -13,4 +13,4 @@ About · Experience · Education, with more sections on the way (Projects, Proje
 ## Elsewhere
 [X](https://x.com/vishivishx) • [LinkedIn](https://linkedin.com/in/vishnu-subramanian-iyer) • [GitHub](https://github.com/vishivishvish)
 
-<!-- readme-grammar-pass: 2026-12-23 -->
+<!-- readme-grammar-pass: 2026-12-31 -->
