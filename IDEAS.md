@@ -33,6 +33,7 @@ In the order they'll appear on the page:
 - [ ] A world map with pins for the places I've been to
 - [ ] A photo gallery for those places
 - [ ] A selection of MOOCs I'm passionate about
+- [ ] A combined timeline of events in my life alongside events in the world around me
 
 ## Reference sites
 
